@@ -29,6 +29,8 @@ This is the same as the last UI but includes space for the gameplay buttons. The
 
 This is meant to be quite simple to not take the players attention away to unnecessary elements. Contains sub menus which do not have UI designed concepts yet, but will be very basic and quick to understand.
 
+## Level Select
+
 <img width="1097" height="558" alt="image" src="https://github.com/user-attachments/assets/dd3a910f-df1a-47f1-b115-c06325e4bd8a" />
 
 Pressing a button will open the menu. Technically this will probably be possible since I could make a list of level prefabs and their ids, and add a button based on how many their are in a list.
