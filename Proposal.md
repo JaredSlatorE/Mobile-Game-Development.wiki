@@ -34,3 +34,7 @@ This is meant to be quite simple to not take the players attention away to unnec
 <img width="1097" height="558" alt="image" src="https://github.com/user-attachments/assets/dd3a910f-df1a-47f1-b115-c06325e4bd8a" />
 
 Pressing a button will open the menu. Technically this will probably be possible since I could make a list of level prefabs and their ids, and add a button based on how many their are in a list.
+
+# Plan / Issues
+
+<img width="1123" height="376" alt="image" src="https://github.com/user-attachments/assets/62c12f7e-21f4-4a84-b7b9-637a8e922b73" />
